@@ -1,6 +1,6 @@
 {
   "name": "syncboard",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "firebase": "^12.2.1",
     "mongoose": "^8.10.1",
     "next": "15.1.7",
     "react": "^19.0.0",
